@@ -16,7 +16,7 @@ concurrency:
 jobs:
   xcodebuild-latest:
     name: xcodebuild (16)
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     strategy:
       matrix:
         command: [test, '']
@@ -48,7 +48,7 @@ jobs:
 
   examples:
     name: Examples
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     strategy:
       matrix:
         xcode: ['16.4']
