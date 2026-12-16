@@ -601,10 +601,10 @@ public struct _StackReducer<Base: Reducer, Destination: Reducer>: Reducer {
     state[keyPath: self.toStackState]._mounted = idsAfter
 
     return .merge(
+      presentEffects,
       destinationEffects,
       baseEffects,
-      cancelEffects,
-      presentEffects
+      cancelEffects
     )
   }
 

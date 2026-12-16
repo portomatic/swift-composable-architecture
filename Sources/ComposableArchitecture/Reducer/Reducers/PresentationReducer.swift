@@ -590,10 +590,10 @@ public struct _PresentationReducer<Base: Reducer, Destination: Reducer>: Reducer
     }
 
     return .merge(
+      presentEffects,
       destinationEffects,
       baseEffects,
-      dismissEffects,
-      presentEffects
+      dismissEffects
     )
   }
 
